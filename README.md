@@ -124,4 +124,4 @@ To explore other epsilon pairs, edit `eps_e` and `eps_r` at the top of `non_conv
 
 - **D'Anna** — epsilon-constraint method.
 - **Foglová** — weighted-sum method.
-- **Romanelli** — model, data, and robustness method.
+- **Romanelli** — model, data, and robustness analysis.
